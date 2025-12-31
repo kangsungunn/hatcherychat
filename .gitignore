@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Model files (large files)
+app/models/midm/
+*.pkl
+*.pickle
+*.pt
+*.safetensors
+*.bin
+*.h5
+*.ckpt
+*.pth
+
+# Hugging Face cache
+.hf_cache/
+**/.hf_cache/
+.cache/
+**/.cache/
+
+# Data files (large)
+*.csv
+*.tsv
+*.xlsx
+*.jsonl
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
